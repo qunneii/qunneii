@@ -6,7 +6,7 @@ I am currently building my foundation in Python, mathematics, and data science w
 
 ### About me 👩🏻‍💻
 
-- Working in Software Engineering
+- Working as a Software Engineer
 - Interested in Machine Learning, Computer Vision, and LLMs
 - Currently focusing on Python for Data Science and ML
 
